@@ -1,0 +1,898 @@
+[
+  {
+    "image": "images/train/POM_IMG_000001.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000003.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/test/POM_IMG_000004.png",
+    "split": "test"
+  },
+  {
+    "image": "images/train/POM_IMG_000005.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000006.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000008.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000012.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000014.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000015.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000016.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000017.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000018.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000021.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000022.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000023.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000024.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000027.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000028.png",
+    "split": "train"
+  },
+  {
+    "image": "images/test/POM_IMG_000029.png",
+    "split": "test"
+  },
+  {
+    "image": "images/train/POM_IMG_000030.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000033.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000035.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000039.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000040.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000043.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000044.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000048.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000049.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000051.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000052.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000053.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000054.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000055.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000056.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000057.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000059.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000060.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000062.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000063.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000065.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000067.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000068.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000069.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000071.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000073.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000074.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000075.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000079.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000080.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000081.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000083.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000085.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000087.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000089.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000090.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000091.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000092.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000093.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000094.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000095.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000097.png",
+    "split": "train"
+  },
+  {
+    "image": "images/test/POM_IMG_000098.jpg",
+    "split": "test"
+  },
+  {
+    "image": "images/train/POM_IMG_000099.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000100.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000101.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000103.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000106.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000109.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000111.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000112.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000113.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000115.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000117.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000119.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000120.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000121.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000122.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000125.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000127.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000133.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000135.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000136.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000137.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000138.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000139.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000140.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000141.png",
+    "split": "train"
+  },
+  {
+    "image": "images/val/POM_IMG_000142.png",
+    "split": "val"
+  },
+  {
+    "image": "images/train/POM_IMG_000144.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000147.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000151.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000152.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000153.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000154.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000155.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000156.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000157.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000160.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000161.png",
+    "split": "train"
+  },
+  {
+    "image": "images/val/POM_IMG_000162.png",
+    "split": "val"
+  },
+  {
+    "image": "images/train/POM_IMG_000164.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/val/POM_IMG_000165.png",
+    "split": "val"
+  },
+  {
+    "image": "images/train/POM_IMG_000166.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000167.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000168.png",
+    "split": "train"
+  },
+  {
+    "image": "images/val/POM_IMG_000169.jpg",
+    "split": "val"
+  },
+  {
+    "image": "images/train/POM_IMG_000171.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/val/POM_IMG_000172.png",
+    "split": "val"
+  },
+  {
+    "image": "images/train/POM_IMG_000175.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000177.png",
+    "split": "train"
+  },
+  {
+    "image": "images/test/POM_IMG_000180.jpg",
+    "split": "test"
+  },
+  {
+    "image": "images/train/POM_IMG_000181.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000182.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000185.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000186.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000189.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000190.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000191.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000195.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000196.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000197.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000201.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000202.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000203.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000204.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000206.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000208.png",
+    "split": "train"
+  },
+  {
+    "image": "images/val/POM_IMG_000209.jpg",
+    "split": "val"
+  },
+  {
+    "image": "images/train/POM_IMG_000212.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000213.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000223.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000224.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000225.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000226.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000229.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000230.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000232.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000233.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000234.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000235.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000236.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000238.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000239.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000240.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000241.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000242.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000244.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000245.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000246.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000247.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000248.png",
+    "split": "train"
+  },
+  {
+    "image": "images/val/POM_IMG_000249.jpg",
+    "split": "val"
+  },
+  {
+    "image": "images/train/POM_IMG_000251.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000254.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000259.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000260.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000261.png",
+    "split": "train"
+  },
+  {
+    "image": "images/test/POM_IMG_000263.png",
+    "split": "test"
+  },
+  {
+    "image": "images/train/POM_IMG_000265.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000266.png",
+    "split": "train"
+  },
+  {
+    "image": "images/test/POM_IMG_000268.jpg",
+    "split": "test"
+  },
+  {
+    "image": "images/train/POM_IMG_000271.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000273.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000274.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000275.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000277.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000278.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000280.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000283.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000286.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000288.png",
+    "split": "train"
+  },
+  {
+    "image": "images/test/POM_IMG_000292.png",
+    "split": "test"
+  },
+  {
+    "image": "images/train/POM_IMG_000293.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000296.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000299.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000302.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000303.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000305.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000307.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000313.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000314.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000315.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000316.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000317.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000319.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000322.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000323.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000324.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000325.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000326.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000327.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000331.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000332.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000333.png",
+    "split": "train"
+  },
+  {
+    "image": "images/val/POM_IMG_000334.jpg",
+    "split": "val"
+  },
+  {
+    "image": "images/train/POM_IMG_000335.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000337.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000338.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000339.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000340.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000341.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000342.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000343.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000344.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000345.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000346.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000347.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000349.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000352.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000353.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000354.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000355.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000356.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000358.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000360.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000361.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000365.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000366.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000367.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000368.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000369.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000371.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000372.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000373.jpg",
+    "split": "train"
+  }
+]

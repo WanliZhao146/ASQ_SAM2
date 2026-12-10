@@ -1,0 +1,202 @@
+[
+  {
+    "image": "images/train/POM_IMG_000020.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000034.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000038.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000041.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000045.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000047.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000088.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000096.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000104.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000107.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000110.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000129.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000130.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000131.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000132.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000149.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000176.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000184.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000187.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000188.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000198.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000205.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000207.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000217.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000219.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000237.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000253.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000256.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000267.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000270.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000272.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000279.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000282.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/test/POM_IMG_000284.jpg",
+    "split": "test"
+  },
+  {
+    "image": "images/train/POM_IMG_000285.png",
+    "split": "train"
+  },
+  {
+    "image": "images/test/POM_IMG_000289.jpg",
+    "split": "test"
+  },
+  {
+    "image": "images/test/POM_IMG_000291.png",
+    "split": "test"
+  },
+  {
+    "image": "images/train/POM_IMG_000298.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/val/POM_IMG_000304.png",
+    "split": "val"
+  },
+  {
+    "image": "images/train/POM_IMG_000309.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000310.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000311.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000318.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000320.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000321.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000330.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000348.jpg",
+    "split": "train"
+  },
+  {
+    "image": "images/val/POM_IMG_000357.png",
+    "split": "val"
+  },
+  {
+    "image": "images/train/POM_IMG_000374.png",
+    "split": "train"
+  },
+  {
+    "image": "images/train/POM_IMG_000375.png",
+    "split": "train"
+  }
+]
